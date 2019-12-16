@@ -1,3 +1,3 @@
 Linkedin
 
-[more](https://www.linkedin.com/in/onyore/)
+Read [more](https://www.linkedin.com/in/onyore/)
